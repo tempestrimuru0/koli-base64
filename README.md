@@ -44,6 +44,8 @@ This library is part of [koli](https://github.com/tempestrimuru0/koli) 0.2 and l
 
 To change it for your project, copy `base64.koli` next to your program and write `use "base64.koli"`.
 
+This file is written in koli alone. The version included in koli 0.2.2 gives the same results and is faster.
+
 ## Test
 
 `koli run tests/base64.koli` must print the text of `tests/base64.out`.
